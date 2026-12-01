@@ -1,10 +1,7 @@
+<!--
 <h1 align="center">strob3</h1>
 
 <div align="center">
-  <!--
-  <p>
-    <code>software</code> · <code>cloud</code> · <code>networking</code> · <code>devops</code>
-  </p>-->
 
   <p>
     <a href="mailto:yaeffiliates@gmail.com"><img src="https://img.shields.io/badge/email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail"/></a>
@@ -13,13 +10,13 @@
   </p>
 </div>
 
-<!--
+
 ## about me
 
 - computer engineering student @ mapúa
 - nyenye
 - nyenyeneye
--->
+
 
 ## tech stack
 
@@ -56,13 +53,11 @@
 
 </div>
 
-## github activity
+-->
 
 <div align="center">
   <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=strob3&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </div>
-
-## contact
 
 <div align="center">
  
